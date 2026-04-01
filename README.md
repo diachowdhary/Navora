@@ -1,11 +1,11 @@
-# 🌍 Navora – Nearby Places Finder
+Navora – Nearby Places Finder
 
 Navora is a simple web app that helps users find nearby places like cafes using real-time data.
 The idea behind this project is to learn how APIs work and how to display dynamic data on a webpage.
 
 ---
 
-## 💡 What this project does
+What this project does
 
 * Takes a city name as input
 * Converts it into coordinates (latitude & longitude)
@@ -14,7 +14,7 @@ The idea behind this project is to learn how APIs work and how to display dynami
 
 ---
 
-## 🛠️ Technologies Used
+Technologies Used
 
 * HTML
 * CSS
@@ -24,7 +24,7 @@ The idea behind this project is to learn how APIs work and how to display dynami
 
 ---
 
-## 📂 Folder Structure
+Folder Structure
 
 ```
 navora/
@@ -46,9 +46,9 @@ navora/
 └── README.md
 ```
 
----
 
-## 🔄 How it works (in simple terms)
+
+How it works (in simple terms)
 
 1. User enters a city name
 2. The app sends a request to convert it into coordinates
@@ -57,7 +57,7 @@ navora/
 
 ---
 
-## ▶️ How to run the project
+How to run the project
 
 1. Download or clone the project
 2. Open `index.html` in your browser
@@ -66,7 +66,7 @@ navora/
 
 ---
 
-## 📌 Current Progress (Milestone 1)
+Current Progress (Milestone 1)
 
 * API integration using fetch
 * Async/await implemented
@@ -75,7 +75,7 @@ navora/
 
 ---
 
-## 🚧 What I plan to add next
+What I plan to add next
 
 * Distance calculation
 * Filters (using array methods like filter and sort)
@@ -84,13 +84,6 @@ navora/
 
 ---
 
-## 👩‍💻 Author
-
-Dia Chowdhary
-
----
-
-## 📝 Note
 
 This project is part of my learning journey and milestone submission. The main goal was to understand how APIs and JavaScript work together in real-world applications.
 
