@@ -1,33 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navora</title>
-
-    <!-- CSS -->
+    <title>Navora — Discover Nearby</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
 
-    <h1>🌍 Navora - Nearby Places</h1>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="toggle-icon">☀</span>
+    </button>
 
-    <!-- Search Section -->
-    <div>
-        <input 
-            type="text" 
-            id="cityInput" 
-            placeholder="Enter city (e.g. Sonipat)"
-        >
-        
-        <button id="searchBtn">Search</button>
+    <header class="hero">
+        <div class="hero-bg-text">NAVORA</div>
+        <div class="hero-content">
+            <div class="logo-badge">📍</div>
+            <h1 class="logo-title">NAVORA</h1>
+            <p class="logo-sub">Discover what's around you — instantly</p>
+        </div>
+    </header>
+
+    <section class="search-section">
+        <div class="search-wrapper">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter a city or area..."
+                    autocomplete="off"
+                />
+                <button id="locateBtn" class="locate-btn" title="Use my location">
+                    <span>◎</span> Locate Me
+                </button>
+            </div>
+            <button id="searchBtn" class="search-btn">
+                <span>Search</span>
+                <span class="btn-arrow">→</span>
+            </button>
+        </div>
+    </section>
+
+    <section class="filters-section">
+        <div class="filters-inner">
+
+            <div class="filter-group">
+                <p class="filter-label">CATEGORY</p>
+                <div class="pills" id="categoryPills">
+                    <button class="pill active" data-category="catering.cafe">☕ Café</button>
+                    <button class="pill" data-category="sport.fitness">🏋️ Gym</button>
+                    <button class="pill" data-category="education.library">📚 Library</button>
+                    <button class="pill" data-category="catering.restaurant">🍽️ Restaurant</button>
+                    <button class="pill" data-category="healthcare.pharmacy">💊 Pharmacy</button>
+                    <button class="pill" data-category="commercial.supermarket">🛒 Market</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <p class="filter-label">RANGE — <span id="rangeDisplay">5</span> KM</p>
+                <div class="slider-track-wrap">
+                    <input type="range" id="rangeSlider" min="1" max="30" value="5" class="range-slider">
+                    <div class="slider-marks">
+                        <span>1</span><span>10</span><span>20</span><span>30</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <main class="results-section">
+        <div id="results" class="results-grid">
+            <div class="empty-state">
+                <div class="empty-icon">🗺️</div>
+                <p>Search a city to discover places around you</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="transportModal">
+            <button class="modal-close" id="modalClose">✕</button>
+            <div class="modal-header">
+                <span class="modal-pin">📍</span>
+                <div>
+                    <h2 class="modal-place-name" id="modalPlaceName">Place Name</h2>
+                    <p class="modal-distance" id="modalDistance">Distance info</p>
+                </div>
+            </div>
+            <p class="modal-section-title">🚗 HOW TO GET THERE</p>
+            <div class="transport-grid" id="transportGrid"></div>
+        </div>
     </div>
 
-    <!-- Results Section -->
-    <div id="results"></div>
-
-    <!-- JS -->
     <script type="module" src="./js/script.js"></script>
-
 </body>
 </html>
